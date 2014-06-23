@@ -1,1 +1,1 @@
-**Next guide:** [Adding Parameters...](https://github.com/adammcarth/instance.js/wiki/Adding-Parameters)
+**Want to contribute?** [Read this page first...](https://github.com/adammcarth/instance.js/wiki/contributing)
