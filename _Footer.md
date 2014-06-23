@@ -1,1 +1,1 @@
-**Did you find this page helpful?** [Shoot me an email...](mailto:adam@adammcarthur.net)
+**Did you find this page helpful?** [Shoot me an email...](mailto:adam[at]adammcarthur[dot]net)
