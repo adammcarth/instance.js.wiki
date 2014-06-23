@@ -85,7 +85,7 @@ var Comment = new Instance({
    url: "/comments/new",
    method: "get",
    defaults: {
-      subscribe_to_thred: false,
+      subscribe_to_thread: false,
       last_page: "http://github.com/adammcarth/instance.js"
    },
    headers: {
