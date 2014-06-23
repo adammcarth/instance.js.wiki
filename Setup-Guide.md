@@ -79,23 +79,34 @@ var Comment = new Instance({
 ### All Together
 That's it for settings! Now let's combine everything we've learned into one super-duper Instance Model, and we're then ready to move on to [other cool stuff](https://github.com/adammcarth/instance.js/wiki/).
 
-```javascript
-var Comment = new Instance({
-   name: "comment",
-   url: "/comments/new",
-   method: "get",
-   defaults: {
-      subscribe_to_thread: false,
-      last_page: "http://github.com/adammcarth/instance.js"
-   },
-   headers: {
-      "My-Custom-Header": "value"
-   },
-   success: function(response) {
-      alert("Yay, we did it!");
-   },
-   error: function(status, response) {
-      alert("Darn it! It failed.");
-   }
-});
+```html
+<head>
+  <title>Creating My First Instance Model</title>
+  <script type="text/javascript" src="./instance.min.js"></script>
+</head>
+
+<body>
+  <h1>Add a new comment</h1>
+
+  <script type="text/javascript">
+     var Comment = new Instance({
+        name: "comment",
+        url: "/comments/new",
+        method: "get",
+        defaults: {
+           subscribe_to_thread: false,
+           last_page: "http://github.com/adammcarth/instance.js"
+        },
+        headers: {
+           "My-Custom-Header": "value"
+        },
+        success: function(response) {
+           alert("Yay, we did it!");
+        },
+        error: function(status, response) {
+           alert("Darn it! It failed.");
+        }
+     });
+  </script>
+</body>
 ```
