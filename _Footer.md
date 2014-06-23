@@ -1,1 +1,1 @@
-**Want to contribute?** [Read this page first...](https://github.com/adammcarth/instance.js/wiki/contributing)
+**Did you find this page helpful?** [Shoot me an email...](mailto:adam@adammcarthur.net)
