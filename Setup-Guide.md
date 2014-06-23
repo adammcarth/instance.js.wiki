@@ -18,7 +18,7 @@ Saving the Instance inside a variable means that we can do cool stuff with it la
 ### Settings
 Now we're ready to pass in some settings to our new instance. Let's rewrite the above code, this time specifying some settings for the `instance.js` script to use. Listed below are all the allowed settings:
 
-**Name:** *Instead of sending your parameters "flat" (eg - `{ :name => "Adam }`), you can give your Instance Model an internal name so that parameters are sent in two-dimensional format (eg - `{ :comment => { :name => "Adam" } }`)*
+**Name:** *Instead of sending your parameters "flat" (eg - `{ :name => "Adam }`), you can give your Instance Model an internal name so that parameters are sent in two-dimensional format (eg - `{:comment => { :name => "Adam" }}`)*
 ```javascript
 var Comment = new Instance({
    name: "comment"
