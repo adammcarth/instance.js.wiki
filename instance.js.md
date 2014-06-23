@@ -1,5 +1,3 @@
-# instance.js
-
 **instance.js** is a lightweight Javascript library that let's you model data on the client side before sending it off as parameters to the server. Check out the [README](https://github.com/adammcarth/instance.js) for a quick demo, or dive deeper by reading the full documentation below...
 
 **Quick overview:**
@@ -15,4 +13,4 @@
 ### [Retrieving Current Parameters](https://github.com/adammcarth/instance.js/wiki/retrieve_parameters)
 ### [Removing Parameters](https://github.com/adammcarth/instance.js/wiki/remove_parameters)
 ### [Resetting/Clearing Instances](https://github.com/adammcarth/instance.js/wiki/reset_instances)
-### [Sending Instances](https://github.com/adammcarth/instance.js/wiki/send_instances)
+### [Sending Instances To The Server](https://github.com/adammcarth/instance.js/wiki/send_instances)
