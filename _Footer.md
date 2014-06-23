@@ -1,0 +1,1 @@
+**Next guide:** [Adding Parameters...](https://github.com/adammcarth/instance.js/wiki/Adding-Parameters)
