@@ -18,28 +18,28 @@ Saving the Instance inside a variable means that we can do cool stuff with it la
 ### Settings
 Now we're ready to pass in some settings to our new instance. Let's rewrite the above code, this time specifying some settings for the `instance.js` script to use. Listed below are all the allowed settings:
 
-**Name:** *Instead of sending your parameters "flat" (eg - `{ :name => "Adam }`), you can give your Instance Model an internal name so that parameters are sent in two-dimensional format (eg - `{:comment => { :name => "Adam" }}`)*
+**Name:** Instead of sending your parameters "flat" (eg - `{ :name => "Adam }`), you can give your Instance Model an internal name so that parameters are sent in two-dimensional format (eg - `{:comment => { :name => "Adam" }}`). [Read more here](https://github.com/adammcarth/instance.js/wiki/Send-Instances#a-brief-note-on-the-name-setting).
 ```javascript
 var Comment = new Instance({
    name: "comment"
 });
 ```
 
-**URL:** *The default URL the the Instance sends the parameters to. Default -* `"./"`
+**URL:** The default URL the the Instance sends the parameters to. Default - `"./"`
 ```javascript
 var Comment = new Instance({
    url: "/comments/new"
 });
 ```
 
-**Method:** *The default HTTP request method to submit the Instance with. Default -* `"post"`
+**Method:** The default HTTP request method to submit the Instance with. Default - `"post"`
 ```javascript
 var Comment = new Instance({
    method: "put"
 });
 ```
 
-**Defaults:** *These default parameters will ship out of the box with the Instance, and won't need to be added again. They can be modified later if need be.*
+**Defaults:** These default parameters will ship out of the box with the Instance, and won't need to be added again. They can be modified later if need be.
 ```javascript
 var Comment = new Instance({
    defaults: {
@@ -49,7 +49,7 @@ var Comment = new Instance({
 });
 ```
 
-**Headers:** *Specify custom HTTP headers to be sent with the AJAX request.*
+**Headers:** Specify custom HTTP headers to be sent with the AJAX request.
 ```javascript
 var Comment = new Instance({
    headers: {
@@ -58,7 +58,7 @@ var Comment = new Instance({
 });
 ```
 
-**Success:** *Define a callback function to be executed if the request is `200 OK`.*
+**Success:** Define a callback function to be executed if the request is `200 OK`.
 ```javascript
 var Comment = new Instance({
    success: function(response) {
@@ -67,7 +67,7 @@ var Comment = new Instance({
 });
 ```
 
-**Error:** *Define a callback function to be executed if the request fails (eg - Error `404` or `500`)*
+**Error:** Define a callback function to be executed if the request fails (eg - Error `404` or `500`)
 ```javascript
 var Comment = new Instance({
    error: function(status, response) {
