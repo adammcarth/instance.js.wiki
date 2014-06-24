@@ -1,0 +1,1 @@
+Want to contribute to instance.js? [Find out how](https://github.com/adammcarth/instance.js/wiki/Contributing).
