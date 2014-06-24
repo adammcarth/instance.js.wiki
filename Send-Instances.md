@@ -1,0 +1,43 @@
+Sending off the Instance to a URL on the server is the ultimate goal of an Instance Model. Remember that [you can define](https://github.com/adammcarth/instance.js/wiki/Setup-Guide#all-together) some `.send();` related settings when defining the Instance Model, including the `URL` and `Method` for the request.
+
+`.send();` will send all of the current parameters associated with the Instance to the specified URL via an AJAX request. Initiating this is not difficult...
+
+### `.send( url, method );`
+
+```
+var Comment = new Instance({
+   name: "comment",
+   url: "/comments/1/update",
+   method: "put"
+});
+```
+
+```
+// Send the instance off to the server using the default
+// settings. If no default settings have been specified,
+// the URL defaults to "./", and method to "post".
+Comment.send();
+```
+
+Or we can send the comment with some custom arguments...
+
+```javascript
+Comment.send("/comments/new", "post");
+```
+
+A callback function is executed if the AJAX request is successful or not. To learn more about these (and other settings), read up on the [settings guide](https://github.com/adammcarth/instance.js/wiki/Setup-Guide).
+
+#### A brief note on the `name` setting
+By default, parameters will send as a "flat" structure. That is,
+
+```ruby
+{ name: "Adam", message: "Hello, world!" }
+```
+
+If you pass in a `name` to the Instance settings, it will effect the way your parameters are sent. They will be converted into a two dimensional structure. This follows conventions from many MVC frameworks, such as Rails. Since the `name` was set to `comment` in the Instance example above - the parameters will now look like this:
+
+```ruby
+{comment: { name: "Adam", message: "Hello, world" }}
+```
+
+This is achieved by changing the parameter to the following pattern: `comment[parameter]=value`. Be aware that some web frameworks will not support this.
