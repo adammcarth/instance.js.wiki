@@ -25,7 +25,7 @@ Or we can send the comment with some custom arguments...
 Comment.send("/comments/new", "post");
 ```
 
-A callback function is executed if the AJAX request is successful or not. To learn more about these (and other settings), read up on the [settings guide](https://github.com/adammcarth/instance.js/wiki/Setup-Guide).
+A callback function is executed if the AJAX request is successful or not. To learn more about these (and other settings), read up on the [settings guide](https://github.com/adammcarth/instance.js/wiki/Setup-Guide#settings).
 
 #### A brief note on the `name` setting
 By default, parameters will send as a "flat" structure. That is,
