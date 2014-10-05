@@ -2,7 +2,7 @@ Sending off the Instance to a URL on the server is the ultimate goal of an Insta
 
 `.send();` will send all of the current parameters associated with the Instance to the specified URL via an AJAX request. Initiating this is not difficult...
 
-### `.send( url, method );`
+### `.send( url, method, validation );`
 
 ```
 var Comment = new Instance({
@@ -27,6 +27,13 @@ Comment.send("/comments/new", "post");
 
 A callback function is executed if the AJAX request is successful or not. To learn more about these (and other settings), read up on the [settings guide](https://github.com/adammcarth/instance.js/wiki/Setup-Guide#settings).
 
+#### Skipping Validation
+
+If you've defined some [client side validation rules](https://github.com/adammcarth/instance.js/wiki/Validations) in the instance model, Instance won't send the model to the server if they fail. To skip validation, simply pass `false` to the `validation` argument of the send function:
+
+```javascript
+Comment.send("/comments/new", "post", false); // skip validation
+```
 
 #### Additional Callbacks
 
