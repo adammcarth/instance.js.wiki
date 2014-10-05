@@ -1,3 +1,5 @@
+### `.validate();`
+
 Instance ships with a handy set of client side validation rules that let you check if user inputted data is in the correct format or not (such as an email address). By default, Instance won't make a request to the server if a validation fails.
 
 Validations are defined in the definition of an Instance Model...
@@ -139,4 +141,12 @@ var Comment = new Instance({
       ...
    }
 });
+```
+
+## Skipping Validation
+
+Don't forget, you can skip validation at any time so that Instance sends data to the server regardless of if it fails validations or not. Simply pass `false` to the `validations` argument of the send function...
+
+```javascript
+Comment.send("/comments/new", "post", false); // skip validation
 ```
