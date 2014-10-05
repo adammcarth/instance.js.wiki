@@ -27,6 +27,22 @@ Comment.send("/comments/new", "post");
 
 A callback function is executed if the AJAX request is successful or not. To learn more about these (and other settings), read up on the [settings guide](https://github.com/adammcarth/instance.js/wiki/Setup-Guide#settings).
 
+
+#### Additional Callbacks
+
+A new feature introduced in [v1.1.0](https://github.com/adammcarth/instance.js/releases/tag/v1.1.0) was some extra callbacks for the send function. Use them from inside the model like so...
+
+```javascript
+var Comment = new Instance({
+   before_send: function() {
+      alert("Instance is about to send your comment to the server!");
+   },
+   after_send: function() {
+      alert("Instance just sent the comment!");
+   }
+});
+```
+
 #### A brief note on the `name` setting
 By default, parameters will send as a "flat" structure. That is,
 
