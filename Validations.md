@@ -1,1 +1,142 @@
-.
+Instance ships with a handy set of client side validation rules that let you check if user inputted data is in the correct format or not (such as an email address). By default, Instance won't make a request to the server if a validation fails.
+
+Validations are defined in the definition of an Instance Model...
+
+```javascript
+var Comment = new Instance({
+   validations: {
+      username: { // the name of the attribute/field that you want to validate
+         min_length: { // name of a preset validation rule (full list below)
+            value: 6,
+            pass: function() { // callback function if validation is OK
+               // highlight the field in green
+            },
+            fail: function() { // callback function if validation FAILS
+               // highlight the field in red and display a message!
+            }
+         }
+      }
+   }
+});
+```
+
+## Rules
+
+**01. Presence:** Checks if the attribute contains anything.
+```javascript
+presence: {
+   value: true || false
+}
+```
+
+**02. Length:** The attribute must be *x* characters long.
+```javascript
+length: {
+   value: <integer>
+}
+```
+
+**03. Maximum Length:** The attribute must be less than *x* characters long.
+```javascript
+max_length: {
+   value: <integer>
+}
+```
+
+**04. Minimum Length:** The attribute must be greater than *x* characters long.
+```javascript
+min_length: {
+   value: <integer>
+}
+```
+
+**05. Numeric:** Checks if the attribute contains numbers and spaces.
+```javascript
+numeric: {
+   value: true || false
+}
+```
+
+**06. Alphabetic:** Checks if the attribute contains letters [aA-zZ] and spaces.
+```javascript
+alphabetic: {
+   value: true || false
+}
+```
+
+**07. Alphanumeric:** Checks if the attribute contains letters [aA-zZ], numbers or spaces.
+```javascript
+presence: {
+   value: true || false
+}
+```
+
+**08. Spaces:** Checks if the attributes contains one or more spaces.
+```javascript
+spaces: {
+   value: true || false
+}
+```
+
+**09. Must Include:** The attribute must *include* certain characters or phrases.
+```javascript
+must_include: {
+   value: <string> || <array>
+}
+```
+
+**10. Must Exclude:** The attribute must *exclude* certain characters or phrases.
+```javascript
+must_exclude: {
+   value: <string> || <array>
+}
+```
+
+**11. Starts With:** Checks if the attribute starts with *x*.
+```javascript
+starts_with: {
+   value: <string>
+}
+```
+
+**12. Ends With:** Checks if the attribute ends with *x*.
+```javascript
+ends_with: {
+   value: <string>
+}
+```
+
+**13. Email Address:** Checks if the attribute is in the form `x@x.x`.
+```javascript
+email: {
+   value: true || false
+}
+```
+
+**14. Custom:** Checks if the instance matches a custom regular expression.
+```javascript
+regex: {
+   value: /^(Oh hai der!)/g
+}
+```
+
+## Callbacks
+
+There's also some nifty callbacks you can use. Define these at the top level of your Instance Model (outside of the `validations` object).
+
+```javascript
+var Comment = new Instance({
+   before_validation: function() {
+      ...
+   },
+   after_validation: function() {
+      ...
+   },
+   validation_passed: function() {
+      ...
+   },
+   validation_failed: function() {
+      ...
+   }
+});
+```
