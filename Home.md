@@ -16,4 +16,5 @@
 ### [Retrieving Current Parameters](https://github.com/adammcarth/instance.js/wiki/Retrieve-Parameters)
 ### [Removing Parameters](https://github.com/adammcarth/instance.js/wiki/Remove-Parameters)
 ### [Resetting/Clearing Instances](https://github.com/adammcarth/instance.js/wiki/Reset-Instances)
+### [Client Side Validations](https://github.com/adammcarth/instance.js/wiki/Validations)
 ### [Sending Instances To The Server](https://github.com/adammcarth/instance.js/wiki/Send-Instances)
