@@ -9,6 +9,8 @@
 - Built-in client side validations
 - **Does not** sync or save data for you.
 
+**Select an article:**
+
 ### [Setting Up A New Instance Model](https://github.com/adammcarth/instance.js/wiki/Setup-Guide)
 ### [Adding Parameters](https://github.com/adammcarth/instance.js/wiki/Add-Parameters)
 ### [Retrieving Current Parameters](https://github.com/adammcarth/instance.js/wiki/Retrieve-Parameters)
