@@ -6,6 +6,7 @@
 - No plugins or dependancies required
 - Provides a space to model/temporarily store data on the client side until you're ready to submit it to the server.
 - CRUD actions for modifying the instance's parameters
+- Built-in client side validations
 - **Does not** sync or save data for you.
 
 ### [Setting Up A New Instance Model](https://github.com/adammcarth/instance.js/wiki/Setup-Guide)
