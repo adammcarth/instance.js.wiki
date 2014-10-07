@@ -138,7 +138,7 @@ url: {
 
 ## Callbacks
 
-There's also some nifty callbacks you can use. Define these at the top level of your Instance Model (outside of the `validations` object).
+There's also some additional callbacks you can use. Define these at the top level of your Instance Model (outside of the `validations` object).
 
 ```javascript
 var Comment = new Instance({
