@@ -164,3 +164,11 @@ Don't forget, you can skip validation at any time so that Instance sends data to
 ```javascript
 Comment.send("/comments/new", "post", false); // skip validation
 ```
+
+## Only Validate
+
+Don't forget you can tell Instance to run validations at any time (without sending data to the server if they pass). All callback functions will be executed after the tests have been completed.
+
+```javascript
+Comment.validate();
+```
