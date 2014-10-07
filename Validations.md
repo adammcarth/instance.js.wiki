@@ -52,21 +52,21 @@ min_length: {
 }
 ```
 
-**05. Numeric:** Checks if the attribute contains numbers and spaces.
+**05. Numeric:** Checks if the attribute contains only numbers (spaces allowed).
 ```javascript
 numeric: {
    value: true || false
 }
 ```
 
-**06. Alphabetic:** Checks if the attribute contains letters [aA-zZ] and spaces.
+**06. Alphabetic:** Checks if the attribute contains only letters (spaces allowed).
 ```javascript
 alphabetic: {
    value: true || false
 }
 ```
 
-**07. Alphanumeric:** Checks if the attribute contains letters [aA-zZ], numbers or spaces.
+**07. Alphanumeric:** Checks if the attribute contains both letters and numbers (spaces allowed).
 ```javascript
 presence: {
    value: true || false
