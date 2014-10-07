@@ -128,7 +128,7 @@ url: {
    value: "/api/check_username" [string]
 }
 ```
-- In your server script, you can access the value of the attribute using the `value` parameter. The above example would generate `/api/check_username?value=<attribute>`.
+- In your server script, you can access the value of the attribute using the `value` parameter. The above example would generate `/api/check_username?value=<attribute>`. For advanced users, the value can also be retrieved from a request header called `Instance-Validation`.
 - To tell Instance the validation/test failed, you can:
   - Return any http status code *other* than `200 OK`
   - or output the text `false`
