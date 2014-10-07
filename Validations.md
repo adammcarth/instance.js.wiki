@@ -122,6 +122,20 @@ regex: {
 }
 ```
 
+**15. URL:** Sends the attribute value to the specified URL in an asynchronous GET request for external validation. Useful for checking username availability etc.
+```javascript
+url: {
+   value: "/api/check_username" [string]
+}
+```
+- In your server script, you can access the value of the attribute using the `value` parameter. The above example would generate `/api/check_username?value=<attribute>`.
+- To tell Instance the validation/test failed, you can:
+  - Return any http status code *other* than `200 OK`
+  - or output the text `false`
+  - or output the text `0`
+- Anything else with a `200` status will be interpreted as passing.
+- Callbacks (`fail`, `pass`) will be executed by Instance as per usual once a response is received.
+
 ## Callbacks
 
 There's also some nifty callbacks you can use. Define these at the top level of your Instance Model (outside of the `validations` object).
