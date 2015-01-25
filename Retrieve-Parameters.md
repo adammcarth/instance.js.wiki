@@ -7,7 +7,7 @@ var ContactForm = new Instance();
 ### `.get( attribute );`
 
 ```javascript
-name = ContactForm.get("name");
+var name = ContactForm.get("name");
 
 alert("Thanks, " + name + ". Your message has been sent!");
 ```
