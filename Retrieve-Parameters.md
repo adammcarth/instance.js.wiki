@@ -15,7 +15,7 @@ alert("Thanks, " + name + ". Your message has been sent!");
 You can also get all of the attributes associated with the Instance by leaving out the arguments from the `.get()` method:
 
 ```javascript
-all_parameters = ContactForm.get();
+var all_parameters = ContactForm.get();
 
 console.log(all_parameters);
 // => { name: "Adam", email: "blah", message: "Hello, world!" }
